@@ -1,0 +1,7 @@
+# Reference/lookup tables for codes
+# 
+# Contains:
+# - ICD-10 diagnosis codes (ICDCodeSet.csv, icd10cm_codes_2023.txt)
+# - HCPCS/CPT procedure codes (hcpc2026_jan/)
+#
+# See README.md for detailed information about these files

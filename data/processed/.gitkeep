@@ -1,0 +1,3 @@
+# Processed/cleaned data (output from ETL pipeline)
+# This folder will contain transformed data ready for database loading
+
